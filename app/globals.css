@@ -241,9 +241,10 @@ h1 em, h2 em { color: var(--forest-bright); font-weight: 700; }
 .contact-rule { height: 1px; margin: 32px 0; background: var(--line-light); }
 .contact-email { display: block; overflow-wrap: anywhere; color: var(--paper); font-family: Georgia, "Times New Roman", serif; font-size: clamp(23px, 2.3vw, 32px); letter-spacing: -.04em; }
 .contact-web { display: flex; justify-content: space-between; gap: 20px; color: var(--paper); font-size: 13px; font-weight: 700; }
+.contact-web + .contact-web { margin-top: 12px; }
 .contact-web span { color: var(--forest-soft); font-size: 18px; }
 .contact-details { padding: 51px 0; background: var(--forest-soft); }
-.contact-detail-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; }
+.contact-detail-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; }
 .contact-detail-grid > div { min-height: 78px; padding-right: 28px; border-right: 1px solid rgba(8,77,24,.25); }
 .contact-detail-grid > div:last-child { border-right: 0; }
 .contact-detail-grid > div > p:not(.footer-label), .contact-detail-grid a { margin: 0; color: var(--forest); font-size: 14px; font-weight: 700; }

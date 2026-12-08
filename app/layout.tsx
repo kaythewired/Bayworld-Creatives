@@ -83,6 +83,7 @@ const organizationSchema = {
   },
   telephone: "+2349064428166",
   email: "info@bayworldcreatives.com",
+  sameAs: ["https://www.instagram.com/bayworldcreatives/"],
   contactPoint: [
     {
       "@type": "ContactPoint",
