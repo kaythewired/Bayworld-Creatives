@@ -68,6 +68,12 @@ export function SiteHeader() {
         </button>
         <Link className="header-cta" href="/contact"><i aria-hidden="true" /> Let&apos;s talk <span aria-hidden="true">&rarr;</span></Link>
         </div>
+        <a className="christmas-strip" href="/contact">
+          <span aria-hidden="true">✦</span>
+          <strong>Season&apos;s greetings from Bayworld</strong>
+          <span className="christmas-strip-message">Let&apos;s make something memorable this Christmas.</span>
+          <span aria-hidden="true">✦</span>
+        </a>
       </header>
     </>
   );

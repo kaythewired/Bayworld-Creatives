@@ -43,6 +43,7 @@ export function HeroShowcase({ slides }: { slides: HeroSlide[] }) {
       <div className="simple-showcase-shade" aria-hidden="true" />
       <div className="site-shell simple-showcase-content">
         <div className="simple-hero-copy" key={activeSlide.src}>
+          <p className="christmas-hero-badge"><span aria-hidden="true">✦</span> Merry Christmas from Bayworld <span aria-hidden="true">✦</span></p>
           <p className="simple-kicker">Creative studio · Lagos, Nigeria</p>
           <h1>{activeSlide.headline}</h1>
           <p className="simple-lead">{activeSlide.lead}</p>

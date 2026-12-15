@@ -13,7 +13,7 @@ export function SiteFooter() {
         <div><p className="footer-label">Contact</p><a href="mailto:info@bayworldcreatives.com">info@bayworldcreatives.com</a><a href="tel:+2349064428166">09064428166</a><a href="tel:+2349066794843">09066794843</a><a href="https://www.instagram.com/bayworldcreatives/" target="_blank" rel="noreferrer">Instagram</a></div>
         <div><p className="footer-label">Company</p><p>Bayworld Creatives</p><p>RC 9388644</p></div>
       </div>
-      <div className="site-shell footer-bottom"><span>&copy; 2026 Bayworld Creatives</span><span>Crafting dreams. Amplifying brands.</span></div>
+      <div className="site-shell footer-bottom"><span>&copy; 2026 Bayworld Creatives</span><span>Merry Christmas · Crafting dreams. Amplifying brands.</span></div>
     </footer>
   );
 }
