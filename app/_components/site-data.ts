@@ -18,7 +18,7 @@ export const creativeImages = [
 
 export const featuredClients = [
   { name: "inDrive", logo: "/client-logos/indrive.png", crop: { canvasWidth: 480, canvasHeight: 480, left: 12, top: 176, width: 456, height: 128 } },
-  { name: "Havana Specialist Hospital", logo: "/client-logos/havana.png", crop: { canvasWidth: 332, canvasHeight: 93, left: 0, top: 0, width: 332, height: 93 } },
+  { name: "Havana Specialist Hospital", logo: "/client-logos/havana.png", crop: { canvasWidth: 320, canvasHeight: 320, left: 44, top: 44, width: 236, height: 246 } },
   { name: "Purna Gummies", logo: "/client-logos/purna.png", crop: { canvasWidth: 720, canvasHeight: 297, left: 3, top: 3, width: 714, height: 291 } },
   { name: "KOKA", logo: "/client-logos/koka.png", crop: { canvasWidth: 380, canvasHeight: 99, left: 0, top: 0, width: 380, height: 99 } },
   { name: "M-KOPA", logo: "/client-logos/mkopa.png", crop: { canvasWidth: 800, canvasHeight: 800, left: 81, top: 324, width: 638, height: 157 } },
